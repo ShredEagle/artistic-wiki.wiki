@@ -9,7 +9,7 @@
 * Tous les modèles exportés doivent être "joined" avant l'export (un plugin blender sera créé pour aider)
 
 # Matériaux
-**Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender.**
+/!\ **Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender.** /!\
 
 Un matériel contient 3 maps:
 - Un map metallic/roughness
