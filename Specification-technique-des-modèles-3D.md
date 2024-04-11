@@ -23,6 +23,7 @@ Toutes les maps doivent être 2048x2048 pixel
 type possible:
 - alb -> albedo
 - mrao -> metallic/roughness + ambient occlusion
+- n -> normal map
 - h -> height map 
 
 ## Modèles
