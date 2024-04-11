@@ -18,7 +18,7 @@ Toutes les maps doivent être 2048x2048 pixel
 
 # Fichiers
 ## Textures
-t_type_nomdelatexture.png
+`t_type_nomdelatexture.png`
 
 type possible:
 - alb -> albedo
@@ -26,4 +26,4 @@ type possible:
 - h -> height map 
 
 ## Modèles
-m_nomdumodele
+`m_nomdumodele.blend`
