@@ -1,1 +1,1 @@
-Hello
+[Specification 3D](https://github.com/ShredEagle/artistic-wiki/wiki/Specification-technique-des-mod%C3%A8les-3D)
