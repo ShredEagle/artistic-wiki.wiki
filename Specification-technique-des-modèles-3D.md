@@ -1,12 +1,12 @@
 # Modèle
 
-* Tous les modèles exportés doivent être "joined" avant l'export (un plugin blender sera créé pour aider)
-
-* Les modèles peuvent contenir plusieurs matériels.
-
 * Le pivot de tous les modèles est a l'origine du modèles (0, 0, 0)
 
 * La modélisation des Assets 3D doivent se baser sur la proportion suivante : 1m = 1 "tile" dans le game
+
+* Les modèles peuvent contenir plusieurs matériels
+
+* Tous les modèles exportés doivent être "joined" avant l'export (un plugin blender sera créé pour aider)
 
 # Matériaux
 **Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender.**
