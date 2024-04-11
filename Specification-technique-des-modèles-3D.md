@@ -12,6 +12,18 @@ Un matériel contient 3 maps:
   - rouge -> metallic
   - vert -> roughness
 - Un normal map
-- Un albedo map
+- Un albedo map (RGBA)
 
 Toutes les maps doivent être 2048x2048 pixel
+
+# Fichiers
+## Textures
+t_type_nomdelatexture.png
+
+type possible:
+- alb -> albedo
+- mrao -> metallic/roughness + ambient occlusion
+- h -> height map 
+
+## Modèles
+m_nomdumodele
