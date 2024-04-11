@@ -25,10 +25,10 @@
 `t_type_nomdelatexture.png`
 
 type possible:
-- alb -> albedo
-- mrao -> metallic/roughness + ambient occlusion
-- n -> normal map
-- h -> height map 
+* alb -> albedo
+* mrao -> metallic/roughness + ambient occlusion
+* n -> normal map
+* h -> height map 
 
 ## Modèles
 `m_nomdumodele.blend`
