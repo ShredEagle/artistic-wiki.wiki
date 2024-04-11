@@ -7,6 +7,8 @@ Les modèles peuvent contenir plusieurs matériels.
 Le pivot de tous les modèles est a l'origine du modèles (0, 0, 0)
 
 # Matériaux
+**Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender.**
+
 Un matériel contient 3 maps:
 - Un map metallic/roughness
   - rouge -> metallic
