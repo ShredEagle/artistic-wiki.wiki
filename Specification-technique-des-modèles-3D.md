@@ -11,11 +11,11 @@
 # Matériaux
 /!\ **Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender.** /!\
 
-Un matériel contient 3 maps:
-- Un map metallic/roughness
-  - rouge -> metallic
-  - vert -> roughness
-- Un normal map
+* Un matériel contient 3 maps:
+> Un map metallic/roughness
+  > rouge -> metallic
+  > vert -> roughness
+> Un normal map
 - Un albedo map (RGBA)
 
 Toutes les maps doivent être 2048x2048 pixel
