@@ -20,6 +20,9 @@
 
 * Toutes les maps doivent être 2048x2048 pixel
 
+## UV unwrapping
+* Vertical and Horizontal UV edge vertices should be snap to a pixel corner
+
 # Fichiers
 ## Textures
 `t_type_nomdelatexture.png`
