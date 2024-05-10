@@ -22,6 +22,9 @@
 
 ## UV unwrapping
 * Vertical and Horizontal UV edge vertices should be snap to a pixel corner
+* Texture d'alignement des mipmaps (bleu = 1024px, jaune = 512px, violet = 256px, vert = 128px). Pour aligner se placer sur le bord gauche ou haut d'une ligne
+![texture_pixel_aligment](https://github.com/ShredEagle/artistic-wiki/assets/971751/37287086-b93a-4926-9e8c-7d214c819327)
+
 
 # Fichiers
 ## Textures
