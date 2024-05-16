@@ -33,6 +33,9 @@
 type possible:
 * alb -> albedo
 * mrao -> metallic/roughness + ambient occlusion
+  * channel red: metallic
+  * channel blue: roughness
+  * channel green: ao
 * n -> normal map
 * h -> height map
 * mask -> all the masks
