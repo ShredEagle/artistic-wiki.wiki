@@ -12,9 +12,10 @@
 :warning: **Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender** :warning: 
 
 * Un matériel contient 3 maps:
-  * Un map metallic/roughness
-    * rouge -> metallic
-    * vert -> roughness
+  * Un map metallic/roughness/ao
+    * channel red: metallic
+    * channel blue: roughness
+    * channel green: ao
   * Un normal map
   * Un albedo map (RGBA)
 
@@ -33,9 +34,6 @@
 type possible:
 * alb -> albedo
 * mrao -> metallic/roughness + ambient occlusion
-  * channel red: metallic
-  * channel blue: roughness
-  * channel green: ao
 * n -> normal map
 * h -> height map
 * mask -> all the masks
