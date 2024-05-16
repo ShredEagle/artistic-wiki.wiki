@@ -34,7 +34,8 @@ type possible:
 * alb -> albedo
 * mrao -> metallic/roughness + ambient occlusion
 * n -> normal map
-* h -> height map 
+* h -> height map
+* mask -> all the masks
 
 ## Modèles
 `m_nomdumodele.blend`
