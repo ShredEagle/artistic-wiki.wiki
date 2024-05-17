@@ -39,26 +39,27 @@ bombe manuelle:
 La bombe manuelle est dirigé par le joueur qui peut viser l'adversaire de son choix. La bombe explose à l'impact. Le joueur touché est momentanément paralysé et perd un certain montant de son score, plus élevé que si c'était l'effet de la bombe autoguidée. C'est plus dur de diriger soit même la bombe et de toucher un autre joueur, alors le résultat doit être plus récompensant que celui de l'autre bombe.
 
 téléportation:
+L'objet de téléportation fait échanger la place du joueur avec celle d'un autre joueur qu'il aura sélectionné avec une touche.
 
 Un joueur ne peut pas cumuler plusieurs pouvoirs. Marcher sur une case où il y a un pouvoir fait disparaître le pouvoir précédent.
 
 # Scénario
 Provide an overview of the game's narrative, including setting, characters, and main plot points. If applicable, describe branching story paths or player choices that affect the narrative.
 
-Le scénario est très vague. Le jeu n'est pas très narratif et se limitera au minimum. Les joueurs incarnent des des personnages qui participent à une émission compétitive où il faut manger plus de nourriture que les autres participants.
+Le scénario est très vague. Le jeu n'est pas très narratif et se limitera au minimum. Les joueurs incarnent des personnages qui participent à une émission compétitive dans une ruine aztèque où il faut manger le plus de nourriture possible. Chaque compétiteur se battra à l'aide de gadgets pour être le vainqueur.
 
-# Direction artistique
-Ambiance générale
-…
-
-# Visuels
+# Direction artistique (voir le figma pour consulter le document complet)
 Describe the art style and visual direction for the game, including character designs, environments, and overall aesthetic.
+Ambiance générale:
+Snacman est un jeu joyeux et mignon, accessible à tous les âges. Il a une esthétique stylisée de jouet/figurine en pâte à modeler.
+Les formes sont rondes et exagérées. Les couleurs sont saturées avec peu de détails peints car la caméra sera en top down, assez éloignée.
 
 # Musiques
 Discuss the sound effects, music, and voice acting (if any) planned for the game, and how they contribute to the overall atmosphere and immersion.
 
 # Level Design
 Outline the structure and layout of levels or game environments, including any puzzles, obstacles, or challenges players will encounter.
+Il y a un niveau unique, une jungle.
 
 # Système de progression
 Detail how players will progress through the game, including experience points, leveling up, unlocking abilities/items, etc.
