@@ -28,21 +28,24 @@ Les point sont symbolisés par un nombre à l'écran qui va réagir visuellement
 Certains tokens de nourriture scorent plus que d'autres, ce qui donnent lieu à des sons et à des effets visuels différents pour chaque types de tokens nourriture.
 
 mécanique des pouvoirs:
-le but est de donner envie aux joueurs d'utiliser les pouvoir pour entraver les autres. C'est la mécanique qui doit être fun.
-Lorsqu'un joueur marche sur une case où un token de pouvoir est représenté, il obtient ce pouvoir.
+le but est de donner envie aux joueurs d'utiliser les pouvoir pour entraver les autres dans leur quête d'amasser des points. La mécanique doit être fun.
+Lorsqu'un joueur marche sur une case où il y a un pouvoir, il l'obtient et peut l'utiliser via une touche.
 Il existe 3 pouvoirs en tout (bombe autoguidée, bombe manuelle et téléportation)
 
 bombe autoguidée:
+La bombe autoguidée se dirige automatiquement sur l'adversaire le plus proche et explose. Le joueur touché peut toujours bouger et utiliser un pouvoir mais il perd un certain montant de son score.
 
 bombe manuelle:
+La bombe manuelle est dirigé par le joueur qui peut viser l'adversaire de son choix. La bombe explose à l'impact. Le joueur touché est momentanément paralysé et perd un certain montant de son score, plus élevé que si c'était l'effet de la bombe autoguidée. C'est plus dur de diriger soit même la bombe et de toucher un autre joueur, alors le résultat doit être plus récompensant que celui de l'autre bombe.
 
 téléportation:
 
+Un joueur ne peut pas cumuler plusieurs pouvoirs. Marcher sur une case où il y a un pouvoir fait disparaître le pouvoir précédent.
 
 # Scénario
 Provide an overview of the game's narrative, including setting, characters, and main plot points. If applicable, describe branching story paths or player choices that affect the narrative.
 
-Le scénario est très vague. Le jeu n'est pas très narratif et se limitera au minimum. Les joueurs incarnentdes des personnages qui participent à une émission compétitive où il faut manger plus de nourriture que les autres participants.
+Le scénario est très vague. Le jeu n'est pas très narratif et se limitera au minimum. Les joueurs incarnent des des personnages qui participent à une émission compétitive où il faut manger plus de nourriture que les autres participants.
 
 # Direction artistique
 Ambiance générale
