@@ -29,7 +29,7 @@
 
 # Fichiers
 ## Textures
-`t_type_nomdelatexture.png`
+`t_nomdelatexture_type.png`
 
 type possible:
 * alb -> albedo
