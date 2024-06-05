@@ -12,6 +12,9 @@
 :warning: **Les matériaux sont définis dans blender, donc ils doivent être nommé proprement dans blender** :warning: 
 
 * Un matériel contient 3 maps:
+  * Un map courbure/height map:
+    * channel red: courbure
+    * channel blue: height
   * Un map metallic/roughness/ao
     * channel red: metallic
     * channel blue: roughness
