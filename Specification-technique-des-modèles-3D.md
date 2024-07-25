@@ -32,14 +32,14 @@
 
 # Fichiers
 ## Textures
-`t_nomdelatexture_type.png`
+`M_nomdumodele_type.png`
 
 type possible:
-* alb -> albedo
-* mrao -> metallic/roughness + ambient occlusion
-* n -> normal map
-* h -> height map
-* mask -> all the masks
+* A -> albedo
+* MRAO -> metallic/roughness + ambient occlusion
+* N -> normal map
+* H -> height map
+* MASK -> all the masks
 
 ## Modèles
-`m_nomdumodele.blend`
+`nomdumodele.blend`
