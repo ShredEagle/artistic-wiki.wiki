@@ -16,8 +16,8 @@
     * channel red: courbure
     * channel blue: height
   * Un map metallic/roughness/ao
-    * channel red: metallic
-    * channel blue: ao
+    * channel red: ao
+    * channel blue: metallic
     * channel green: roughness
   * Un normal map
   * Un albedo map (RGBA)
